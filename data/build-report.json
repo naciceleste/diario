@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-07T12:17:11.321024+00:00",
+  "at": "2026-12-11T12:15:34.137320+00:00",
   "feeds": [
     {
       "outlet": "elDiarioAR",
       "rss": "https://www.eldiarioar.com/rss/",
       "status": 200,
-      "recent_items": 6,
+      "recent_items": 15,
       "note": null,
       "final_url": "https://www.eldiarioar.com/rss/"
     },
@@ -13,7 +13,7 @@
       "outlet": "Cenital",
       "rss": "https://cenital.com/feed/",
       "status": 200,
-      "recent_items": 1,
+      "recent_items": 2,
       "note": null,
       "final_url": "https://cenital.com/feed/"
     },
@@ -21,7 +21,7 @@
       "outlet": "Revista Anfibia",
       "rss": "https://www.revistaanfibia.com/feed/",
       "status": 200,
-      "recent_items": 2,
+      "recent_items": 1,
       "note": null,
       "final_url": "https://www.revistaanfibia.com/feed/"
     },
@@ -37,7 +37,7 @@
       "outlet": "la diaria",
       "rss": "https://ladiaria.com.uy/feeds/articulos/",
       "status": 200,
-      "recent_items": 23,
+      "recent_items": 21,
       "note": null,
       "final_url": "https://ladiaria.com.uy/feeds/articulos/"
     },
@@ -53,7 +53,7 @@
       "outlet": "Delfino.cr",
       "rss": "https://delfino.cr/feed",
       "status": 200,
-      "recent_items": 0,
+      "recent_items": 7,
       "note": null,
       "final_url": "https://delfino.cr/feed"
     },
@@ -61,20 +61,23 @@
       "outlet": "Semanario Universidad",
       "rss": "https://semanariouniversidad.com/feed/",
       "status": 200,
-      "recent_items": 0,
+      "recent_items": 3,
       "note": null,
       "final_url": "https://semanariouniversidad.com/feed/"
     },
     {
       "outlet": "El Observador CR",
       "rss": "https://observador.cr/feed/",
-      "error": "mismatched tag: line 93, column 2"
+      "status": 200,
+      "recent_items": 4,
+      "note": null,
+      "final_url": "https://observador.cr/feed/"
     },
     {
       "outlet": "elDiario.es",
       "rss": "https://www.eldiario.es/rss/",
       "status": 200,
-      "recent_items": 17,
+      "recent_items": 27,
       "note": null,
       "final_url": "https://www.eldiario.es/rss/"
     },
@@ -82,7 +85,7 @@
       "outlet": "El Confidencial",
       "rss": "https://rss.elconfidencial.com/espana/",
       "status": 200,
-      "recent_items": 0,
+      "recent_items": 4,
       "note": null,
       "final_url": "https://rss.elconfidencial.com/espana/"
     },
@@ -90,7 +93,7 @@
       "outlet": "infoLibre",
       "rss": "https://www.infolibre.es/rss/",
       "status": 200,
-      "recent_items": 10,
+      "recent_items": 11,
       "note": null,
       "final_url": "https://www.infolibre.es/rss/"
     },
@@ -98,7 +101,7 @@
       "outlet": "Xataka",
       "rss": "https://www.xataka.com/index.xml",
       "status": 200,
-      "recent_items": 12,
+      "recent_items": 7,
       "note": null,
       "final_url": "https://www.xataka.com/feedburner.xml"
     },
@@ -106,7 +109,7 @@
       "outlet": "Genbeta",
       "rss": "https://www.genbeta.com/index.xml",
       "status": 200,
-      "recent_items": 2,
+      "recent_items": 0,
       "note": null,
       "final_url": "https://www.genbeta.com/feedburner.xml"
     },
@@ -114,7 +117,7 @@
       "outlet": "BBC Mundo",
       "rss": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "status": 200,
-      "recent_items": 4,
+      "recent_items": 8,
       "note": null,
       "final_url": "https://feeds.bbci.co.uk/mundo/rss.xml"
     },
@@ -122,7 +125,7 @@
       "outlet": "DW español",
       "rss": "https://rss.dw.com/rdf/rss-sp-all",
       "status": 200,
-      "recent_items": 2,
+      "recent_items": 4,
       "note": null,
       "final_url": "https://rss.dw.com/rdf/rss-sp-all"
     },
@@ -130,7 +133,7 @@
       "outlet": "France24 español",
       "rss": "https://www.france24.com/es/rss",
       "status": 200,
-      "recent_items": 9,
+      "recent_items": 11,
       "note": null,
       "final_url": "https://www.france24.com/es/rss"
     },
@@ -146,7 +149,7 @@
       "outlet": "Olé",
       "rss": "https://www.ole.com.ar/rss/ultimas-noticias/",
       "status": 200,
-      "recent_items": 6,
+      "recent_items": 4,
       "note": null,
       "final_url": "https://www.ole.com.ar/rss/ultimas-noticias/"
     },
@@ -162,7 +165,7 @@
       "outlet": "Marca",
       "rss": "https://e00-marca.uecdn.es/rss/portada.xml",
       "status": 200,
-      "recent_items": 0,
+      "recent_items": 9,
       "note": null,
       "final_url": "https://e00-xlk-ue-marca.uecdn.es/rss/googlenews/portada.xml"
     },
@@ -202,7 +205,7 @@
       "outlet": "Hipertextual",
       "rss": "https://hipertextual.com/feed",
       "status": 200,
-      "recent_items": 3,
+      "recent_items": 4,
       "note": null,
       "final_url": "https://hipertextual.com/feed/"
     },
@@ -210,7 +213,7 @@
       "outlet": "Microsiervos",
       "rss": "https://www.microsiervos.com/index.xml",
       "status": 200,
-      "recent_items": 1,
+      "recent_items": 0,
       "note": null,
       "final_url": "https://www.microsiervos.com/index.xml"
     },
@@ -226,7 +229,7 @@
       "outlet": "elDiario.es Viajes",
       "rss": "https://www.eldiario.es/rss/viajes/",
       "status": 200,
-      "recent_items": 4,
+      "recent_items": 2,
       "note": null,
       "final_url": "https://www.eldiario.es/rss/viajes/"
     },
@@ -242,7 +245,7 @@
       "outlet": "El Pachinko",
       "rss": "https://www.elpachinko.com/feed/",
       "status": 200,
-      "recent_items": 0,
+      "recent_items": 1,
       "note": null,
       "final_url": "https://queverentusviajes.com/feed"
     },
@@ -258,7 +261,7 @@
       "outlet": "Infobae",
       "rss": "https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml",
       "status": 200,
-      "recent_items": 27,
+      "recent_items": 15,
       "note": null,
       "final_url": "https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml"
     },
@@ -266,7 +269,7 @@
       "outlet": "La Nación",
       "rss": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml",
       "status": 200,
-      "recent_items": 12,
+      "recent_items": 15,
       "note": null,
       "final_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml"
     },
@@ -274,7 +277,7 @@
       "outlet": "Clarín",
       "rss": "https://www.clarin.com/rss/lo-ultimo/",
       "status": 200,
-      "recent_items": 6,
+      "recent_items": 1,
       "note": null,
       "final_url": "https://www.clarin.com/rss/lo-ultimo/"
     },
@@ -282,7 +285,7 @@
       "outlet": "Perfil",
       "rss": "https://www.perfil.com/feed",
       "status": 200,
-      "recent_items": 20,
+      "recent_items": 14,
       "note": null,
       "final_url": "https://www.perfil.com/feed"
     },
@@ -290,7 +293,7 @@
       "outlet": "Infobae Deportes",
       "rss": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
       "status": 200,
-      "recent_items": 24,
+      "recent_items": 25,
       "note": null,
       "final_url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/?outputType=xml"
     },
@@ -306,7 +309,7 @@
       "outlet": "La Nación CR",
       "rss": "https://www.nacion.com/arc/outboundfeeds/rss/?outputType=xml",
       "status": 200,
-      "recent_items": 15,
+      "recent_items": 24,
       "note": null,
       "final_url": "https://www.nacion.com/arc/outboundfeeds/rss/?outputType=xml"
     },
@@ -314,7 +317,7 @@
       "outlet": "El País",
       "rss": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
       "status": 200,
-      "recent_items": 42,
+      "recent_items": 41,
       "note": null,
       "final_url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"
     },
@@ -330,7 +333,7 @@
       "outlet": "Euronews en español",
       "rss": "https://es.euronews.com/rss",
       "status": 200,
-      "recent_items": 17,
+      "recent_items": 15,
       "note": null,
       "final_url": "https://es.euronews.com/rss"
     },
@@ -345,75 +348,50 @@
   ],
   "failed_urls": [
     {
-      "url": "https://elpais.com/economia/2026-12-07/bruselas-culmina-la-reforma-que-facilitara-las-fusiones-para-crear-grandes-empresas-europeas.html",
-      "outlet": "El País",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
       "url": "https://www.montevideo.com.uy/auc.aspx",
       "outlet": "Montevideo Portal",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "url": "http://www.microsiervos.com/archivo/tecnologia/cruce-cables-118-mujeres-aportaciones-tecnologia.html",
-      "outlet": "Microsiervos",
-      "error": "HTTP Error 500: Internal Server Error"
-    },
-    {
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/wall-street-opera-casi-sin-descanso-estrena-la-negociacion-de-23-horas-con-las-tecnologicas-como-protagonistas.html",
+      "url": "https://elpais.com/deportes/futbol/2026-12-11/camavinga-el-falso-6-que-emergio-del-divan-de-mourinho-de-la-roja-en-munich-a-dominar-al-arsenal.html",
       "outlet": "El País",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://elpais.com/economia/negocios/2026-12-07/el-cambio-se-abre-paso-en-redeia.html",
+      "url": "https://elpais.com/deportes/futbol/2026-12-10/el-celta-se-marcha-de-marsella-aun-con-vida-en-la-europa-league.html",
       "outlet": "El País",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "url": "https://elpais.com/ideas/2026-12-07/paulina-borsook-la-profeta-que-les-vio-el-plumero-a-los-tecnoligarcas.html",
-      "outlet": "El País",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://elpais.com/opinion/2026-12-07/el-criptodrama-y-los-descubrimientos.html",
-      "outlet": "El País",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://elpais.com/tecnologia/2026-12-07/espana-y-europa-tratan-de-acelerar-su-paso-a-la-criptografia-postcuantica-tras-la-alerta-de-ee-uu.html",
-      "outlet": "El País",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "url": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
+      "url": "https://elpais.com/ideas/2026-12-11/los-ricos-ya-no-descansan-cuando-las-elites-presumen-de-jornadas-interminables.html",
       "outlet": "El País",
       "error": "HTTP Error 403: Forbidden"
     }
   ],
   "section_shortages": {
-    "Básquetbol": 3
+    "Tenis": 2
   },
   "success": true,
   "counts": {
-    "total": 44,
+    "total": 49,
     "lead": 1,
     "destacadas": 5,
     "sections": {
       "Política": 6,
       "Economía": 6,
       "Fútbol": 6,
-      "Básquetbol": 3,
-      "Tenis": 4,
-      "Tech": 4,
-      "IA": 4,
+      "Básquetbol": 6,
+      "Tenis": 2,
+      "Tech": 6,
+      "IA": 6,
       "Viajes": 5
     },
-    "independent": 29,
-    "images": 41,
+    "independent": 37,
+    "images": 49,
     "regions": {
       "Argentina": 15,
-      "Uruguay": 8,
-      "Costa Rica": 2,
+      "Uruguay": 7,
+      "Costa Rica": 8,
       "España": 10,
       "Mundo": 9
     }
