@@ -1,0 +1,1410 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T12:14:46.025458+00:00",
+  "timezone": "America/Costa_Rica",
+  "window_hours": 36,
+  "lead": {
+    "title": "Congreso de EE. UU. resella ley de transparencia sobre archivos Epstein tras veto de Trump",
+    "url": "https://delfino.cr/2026/12/congreso-de-ee-uu-resella-ley-de-transparencia-sobre-archivos-epstein-tras-veto-de-trump",
+    "outlet": "Delfino.cr",
+    "region": "Costa Rica",
+    "independent": true,
+    "section": "Política",
+    "published_at": "2026-12-18T06:52:33+00:00",
+    "excerpt": "Este es el contenido curado de los acontecimientos diarios más relevantes alrededor del mundo. Congreso de EE. UU. resella ley sobre archivos Epstein tras veto de Trump — El Congreso de Estados…",
+    "coverage": [
+      "DW español",
+      "Delfino.cr",
+      "Euronews en español",
+      "France24 español",
+      "La Nación CR",
+      "elDiarioAR",
+      "la diaria"
+    ],
+    "score": 19.105,
+    "id": "40a8de99a2640110",
+    "url_verified": true,
+    "url_status": 200,
+    "url_checked_at": "2026-12-18T12:15:06.127135+00:00",
+    "image": "assets/noticias/9bf58fcd8b4d68c233ce.jpg",
+    "image_credit": "Delfino.cr"
+  },
+  "destacadas": [
+    {
+      "title": "El Congreso de EE.UU. se rebela ante Trump y anula su veto al proyecto de ley de transparencia sobre Epstein",
+      "url": "https://www.eldiarioar.com/mundo/camara-representantes-eeuu-reacciona-trump-anula-veto-proyecto-ley-transparencia-epstein_1_13745333.html",
+      "outlet": "elDiarioAR",
+      "region": "Argentina",
+      "independent": true,
+      "section": "Política",
+      "published_at": "2026-12-17T20:11:41+00:00",
+      "excerpt": "Es la primera vez que la Cámara de Representantes y el Senado revocan un veto de Trump en su segundo mandato, lo que supone una notable reprimenda política al presidente, en un momento en que los…",
+      "coverage": [
+        "BBC Mundo",
+        "DW español",
+        "Delfino.cr",
+        "France24 español",
+        "La Nación CR",
+        "elDiario.es",
+        "elDiarioAR",
+        "la diaria"
+      ],
+      "score": 17.325,
+      "id": "28625346c5914073",
+      "url_verified": true,
+      "url_status": 200,
+      "url_checked_at": "2026-12-18T12:15:06.674221+00:00",
+      "image": "assets/noticias/d2489bac53b91a40703b.jpg",
+      "image_credit": "elDiarioAR"
+    },
+    {
+      "title": "El Congreso levantó el veto de Trump a una ley para el acceso a los documentos del caso Epstein",
+      "url": "https://ladiaria.com.uy/mundo/articulo/2026/12/el-congreso-levanto-el-veto-de-trump-a-una-ley-para-el-acceso-a-los-documentos-del-caso-epstein",
+      "outlet": "la diaria",
+      "region": "Uruguay",
+      "independent": true,
+      "section": "Política",
+      "published_at": "2026-12-17T23:14:58+00:00",
+      "excerpt": "El proyecto, que permite reclamar que se publiquen archivos que siguen bajo reserva, se convirtió en ley con el voto abrumador de demócratas y republicanos en las dos cámaras. Duró menos de un día…",
+      "coverage": [
+        "BBC Mundo",
+        "DW español",
+        "Delfino.cr",
+        "France24 español",
+        "elDiarioAR",
+        "la diaria"
+      ],
+      "score": 17.834,
+      "id": "87832675c76ef424",
+      "url_verified": true,
+      "url_status": 200,
+      "url_checked_at": "2026-12-18T12:15:07.023467+00:00",
+      "image": "assets/noticias/fdc136a0451ffb364582.webp",
+      "image_credit": "la diaria"
+    },
+    {
+      "title": "Santi Aldama firma 23 puntos ante los Sixers, la mejor anotación de un español en la NBA esta temporada",
+      "url": "https://www.solobasket.com/nba/santi-aldama-23-puntos-mavericks-sixers",
+      "outlet": "Solo Basket",
+      "region": "España",
+      "independent": true,
+      "section": "Básquetbol",
+      "published_at": "2026-12-18T08:13:00+00:00",
+      "excerpt": "Santi Aldama firma 23 puntos, 9 rebotes y 5 asistencias en la derrota de los Mavericks ante los Sixers (111-108), la mayor anotación de un español en la NBA este curso.",
+      "coverage": [
+        "Gigantes del Basket",
+        "Solo Basket"
+      ],
+      "score": 11.328,
+      "id": "60315089a84fba0e",
+      "url_verified": true,
+      "url_status": 200,
+      "url_checked_at": "2026-12-18T12:15:09.831506+00:00",
+      "image": "assets/noticias/b191789aebbaca839315.jpg",
+      "image_credit": "Solo Basket"
+    },
+    {
+      "title": "Las mejores excursiones y actividades en Cuenca y alrededores",
+      "url": "https://www.viajablog.com/mejores-excursiones-actividades-cuenca",
+      "outlet": "Viajablog",
+      "region": "Mundo",
+      "independent": true,
+      "section": "Viajes",
+      "published_at": "2026-12-18T11:53:04+00:00",
+      "excerpt": "Cuenca es una de esas ciudades donde resulta difícil elegir entre dedicar otro día a sus monumentos o salir a […]",
+      "coverage": [
+        "Viajablog"
+      ],
+      "score": 9.94,
+      "id": "d7b11cbd242a55e8",
+      "url_verified": true,
+      "url_status": 200,
+      "url_checked_at": "2026-12-18T12:15:14.279647+00:00",
+      "image": "assets/noticias/658beac6f334638e5f4a.webp",
+      "image_credit": "Viajablog"
+    },
+    {
+      "title": "El resumen de la noche NBA: Highlights, resultados y estadísticas. Santi Aldama firma su mejor partido de la…",
+      "url": "https://www.gigantes.com/nba/resumen-nba-hoy-highlights-resultados-estadisticas",
+      "outlet": "Gigantes del Basket",
+      "region": "España",
+      "independent": true,
+      "section": "Básquetbol",
+      "published_at": "2026-12-18T07:53:34+00:00",
+      "excerpt": "Repasamos todo lo ocurrido en la madrugada NBA La entrada El resumen de la noche NBA: Highlights, resultados y estadísticas. Santi Aldama firma su mejor partido de la temporada se publicó primero en…",
+      "coverage": [
+        "Gigantes del Basket",
+        "Solo Basket"
+      ],
+      "score": 11.274,
+      "id": "8dab083fe137d3ac",
+      "url_verified": true,
+      "url_status": 200,
+      "url_checked_at": "2026-12-18T12:15:12.856818+00:00",
+      "image": "assets/noticias/6a01b3fc4ac7b9622baa.jpg",
+      "image_credit": "Gigantes del Basket"
+    }
+  ],
+  "sections": {
+    "Política": [
+      {
+        "title": "“Somos la contrarrevolución en persona”: la misteriosa organización ultra de EE.UU. que teje lazos con los…",
+        "url": "https://www.eldiarioar.com/mundo/contrarrevolucion-persona-misteriosa-organizacion-ultra-eeuu-teje-lazos-aliados-trump_1_13745412.html",
+        "outlet": "elDiarioAR",
+        "region": "Argentina",
+        "independent": true,
+        "section": "Política",
+        "published_at": "2026-12-18T08:09:16+00:00",
+        "excerpt": "Delphica Society, el club al que solo se puede acceder por invitación y que organiza lujosos eventos para la extrema derecha de EE.UU., invita a republicanos cercanos a Trump en calidad de…",
+        "coverage": [
+          "elDiario.es",
+          "elDiarioAR"
+        ],
+        "score": 11.318,
+        "id": "f29fde3753e83db6",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:06.649578+00:00",
+        "image": "assets/noticias/da6ca5d5cd164e7ba82e.jpg",
+        "image_credit": "elDiarioAR"
+      },
+      {
+        "title": "Análisis de la BBC: Trump se enfrenta de nuevo a la furia de los republicanos por los archivos del caso…",
+        "url": "https://observador.cr/analisis-de-la-bbc-trump-se-enfrenta-de-nuevo-a-la-furia-de-los-republicanos-por-los-archivos-del-caso-epstein",
+        "outlet": "El Observador CR",
+        "region": "Costa Rica",
+        "independent": true,
+        "section": "Política",
+        "published_at": "2026-12-18T02:30:00+00:00",
+        "excerpt": "La decisión de Trump también profundiza las crecientes divisiones entre Trump y los republicanos en el Congreso. Y la gente de pregunta: ¿le teme a algo? The post Análisis de la BBC: Trump se…",
+        "coverage": [
+          "BBC Mundo",
+          "El Observador CR"
+        ],
+        "score": 10.376,
+        "id": "e49264f1c8e1fd3f",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:06.711731+00:00",
+        "image": "assets/noticias/f0d46bdd089c724edd07.jpg",
+        "image_credit": "El Observador CR"
+      },
+      {
+        "title": "A 25 años del estallido de 2001, habrá marchas contra el ajuste de Milei y homenajes a las víctimas de la…",
+        "url": "https://www.eldiarioar.com/politica/25-anos-estallido-2001-habra-marchas-ajuste-milei-homenajes-victimas-represion_1_13746185.html",
+        "outlet": "elDiarioAR",
+        "region": "Argentina",
+        "independent": true,
+        "section": "Política",
+        "published_at": "2026-12-18T11:13:07+00:00",
+        "excerpt": "Organizaciones sociales, sindicales, estudiantiles y partidos de izquierda se movilizarán este sábado a Plaza de Mayo. También se anunciaron actividades conmemorativas en Rosario, Córdoba, Neuquén y…",
+        "coverage": [
+          "elDiarioAR"
+        ],
+        "score": 9.829,
+        "id": "d98360c15cc6f270",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:06.576778+00:00",
+        "image": "assets/noticias/6062dae4c245d705223f.jpg",
+        "image_credit": "elDiarioAR"
+      },
+      {
+        "title": "El Gobierno valora prorrogar el escudo antiopas y las ayudas por la guerra en Irán en su último Consejo de…",
+        "url": "https://www.eldiario.es/economia/gobierno-valora-prorrogar-escudo-antiopas-ayudas-guerra-iran-ultimo-consejo-ministros_1_13745681.html",
+        "outlet": "elDiario.es",
+        "region": "España",
+        "independent": true,
+        "section": "Política",
+        "published_at": "2026-12-18T10:05:14+00:00",
+        "excerpt": "El Ejecutivo en funciones estudia una extensión temporal, de solo un mes, de las rebajas fiscales a los carburantes para evitar un vacío antes de la llegada de PP y Vox a La Moncloa El Gobierno en…",
+        "coverage": [
+          "elDiario.es"
+        ],
+        "score": 9.64,
+        "id": "73da2384d9500687",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:18.496943+00:00",
+        "image": "assets/noticias/0b46de8a38e0d1a73b94.jpg",
+        "image_credit": "elDiario.es"
+      },
+      {
+        "title": "Llorca sitúa a una 'pata negra' del PP al frente de Vivienda por la marcha de Camarero al Senado",
+        "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-18/llorca-historica-pp-vivienda-marcha-camararo-senado_4487393",
+        "outlet": "El Confidencial",
+        "region": "España",
+        "independent": true,
+        "section": "Política",
+        "published_at": "2026-12-18T09:39:00+00:00",
+        "excerpt": "La excaldesa de Alzira, Elena Bastidas, llevará la cartera también con competencias en Igualdad y Empleo hasta las elecciones de mayo. José Díez asciende a vicepresidente primero",
+        "coverage": [
+          "El Confidencial"
+        ],
+        "score": 9.567,
+        "id": "668bd69d7acafe05",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:18.540258+00:00",
+        "image": "assets/noticias/4258af74049227410b82.jpg",
+        "image_credit": "El Confidencial"
+      },
+      {
+        "title": "La Justicia aleja la posibilidad de que la Fundación Francisco Franco desaparezca",
+        "url": "https://www.eldiario.es/sociedad/justicia-aleja-posibilidad-fundacion-francisco-franco-desaparezca_1_13743508.html",
+        "outlet": "elDiario.es",
+        "region": "España",
+        "independent": true,
+        "section": "Política",
+        "published_at": "2026-12-17T21:11:55+00:00",
+        "excerpt": "La organización, creada en 1976, celebra las últimas decisiones judiciales mientras gana tiempo ante un posible futuro Gobierno de PP y Vox, con el que podría encontrar una oportunidad más de…",
+        "coverage": [
+          "Euronews en español",
+          "elDiario.es"
+        ],
+        "score": 9.492,
+        "id": "c45d8cb287082867",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:18.295864+00:00",
+        "image": "assets/noticias/01e57f127190e903994d.jpg",
+        "image_credit": "elDiario.es"
+      }
+    ],
+    "Economía": [
+      {
+        "title": "Banco Central rechaza culpar solo al tipo de cambio por el cierre de fincas de Del Monte",
+        "url": "https://delfino.cr/2026/12/banco-central-rechaza-culpar-solo-al-tipo-de-cambio-por-el-cierre-de-fincas-de-del-monte",
+        "outlet": "Delfino.cr",
+        "region": "Costa Rica",
+        "independent": true,
+        "section": "Economía",
+        "published_at": "2026-12-18T00:33:49+00:00",
+        "excerpt": "El Banco Central afirmó que la caída del dólar no explica por sí sola la salida de Del Monte de 11 fincas del Caribe, defendió sus compras de divisas en 2026 y omitió que la propia empresa citó la…",
+        "coverage": [
+          "Delfino.cr",
+          "La Nación CR"
+        ],
+        "score": 10.053,
+        "id": "4bdd6b1fba38abbb",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:06.110538+00:00",
+        "image": "assets/noticias/4993d85314294c96290e.jpg",
+        "image_credit": "Delfino.cr"
+      },
+      {
+        "title": "Pérez Llorca vuelve a conceder 300.000 euros del presupuesto de Emergencias a la Fundación Toro de Lidia…",
+        "url": "https://www.eldiario.es/comunitat-valenciana/politica/perez-llorca-vuelve-conceder-300-000-euros-presupuesto-emergencias-fundacion-toro-lidia-impulso-vox_1_13746121.html",
+        "outlet": "elDiario.es",
+        "region": "España",
+        "independent": true,
+        "section": "Economía",
+        "published_at": "2026-12-18T11:02:02+00:00",
+        "excerpt": "El Diari Oficial de la Generalitat consolida la apuesta que inició la ultraderecha con el torero y exvicepresidente Vicente Barrera y aprueba la subvención para realizar festejos taurinos por tercer…",
+        "coverage": [
+          "elDiario.es"
+        ],
+        "score": 9.798,
+        "id": "759262b91472ef40",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:06.241072+00:00",
+        "image": "assets/noticias/8fb7fed2e1daca67e435.jpg",
+        "image_credit": "elDiario.es"
+      },
+      {
+        "title": "El Banco de España prevé un freno en la inflación tras la caída del petróleo pero el IPC seguirá por encima…",
+        "url": "https://www.eldiario.es/economia/banco-espana-preve-freno-inflacion-caida-petroleo-ipc-seguira-3-2027_1_13745994.html",
+        "outlet": "elDiario.es",
+        "region": "España",
+        "independent": true,
+        "section": "Economía",
+        "published_at": "2026-12-18T11:00:03+00:00",
+        "excerpt": "El supervisor mantiene en el 2,6% y 2,2% la proyección de crecimiento para 2026 y 2027 y anticipa un menor mordisco de los precios en el bolsillo para el próximo año El Gobierno valora prorrogar el…",
+        "coverage": [
+          "elDiario.es"
+        ],
+        "score": 9.792,
+        "id": "201ec7eaa49a898c",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:10.202300+00:00",
+        "image": "assets/noticias/5b64327d37ee493fa05c.jpg",
+        "image_credit": "elDiario.es"
+      },
+      {
+        "title": "Banco Central mantendrá comisiones máximas por pagos con tarjeta durante 2027",
+        "url": "https://delfino.cr/2026/12/banco-central-mantendra-comisiones-maximas-por-pagos-con-tarjeta-durante-2027",
+        "outlet": "Delfino.cr",
+        "region": "Costa Rica",
+        "independent": true,
+        "section": "Economía",
+        "published_at": "2026-12-17T22:34:11+00:00",
+        "excerpt": "Pagos locales con tarjeta aumentaron de 348 millones a 1.323 millones en cinco años, mientras que la comisión promedio que pagan los comercios disminuyó del 2,63% al 1,86%.",
+        "coverage": [
+          "Delfino.cr",
+          "La Nación CR"
+        ],
+        "score": 9.721,
+        "id": "9bf23a0621394f67",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:19.734311+00:00",
+        "image": "assets/noticias/eb4dc52aca34a688180d.jpg",
+        "image_credit": "Delfino.cr"
+      },
+      {
+        "title": "OIJ proyecta cerrar el año con 1.300 investigaciones por venta de droga en medio de la incertidumbre por su…",
+        "url": "https://observador.cr/oij-proyecta-cerrar-el-ano-con-1-300-investigaciones-por-venta-de-droga-en-medio-de-la-incertidumbre-por-su-presupuesto-para-2027",
+        "outlet": "El Observador CR",
+        "region": "Costa Rica",
+        "independent": true,
+        "section": "Economía",
+        "published_at": "2026-12-18T06:02:00+00:00",
+        "excerpt": "En cuatro años el país pasó de atender 488 casos por venta de droga a 1.300, lo que representaría un incremento del 166,4%. The post OIJ proyecta cerrar el año con 1.300 investigaciones por venta de…",
+        "coverage": [
+          "El Observador CR"
+        ],
+        "score": 8.965,
+        "id": "024822a7ee087db8",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:19.674600+00:00",
+        "image": "assets/noticias/9ad08a2ec5381685cc2c.webp",
+        "image_credit": "El Observador CR"
+      },
+      {
+        "title": "Conaprole, UPM y el Frigorífico Tacuarembó fueron distinguidas como las tres mayores empresas exportadoras…",
+        "url": "https://ladiaria.com.uy/trabajo/articulo/2026/12/conaprole-upm-y-el-frigorifico-tacuarembo-fueron-distinguidas-como-las-tres-mayores-empresas-exportadoras-de-bienes",
+        "outlet": "la diaria",
+        "region": "Uruguay",
+        "independent": true,
+        "section": "Economía",
+        "published_at": "2026-12-17T23:26:06+00:00",
+        "excerpt": "El BROU y la Unión de Exportadores del Uruguay distinguieron a empresas y destinos en el Reconocimiento al Esfuerzo Exportador. El Banco de la República Oriental del Uruguay (BROU) y la Unión de…",
+        "coverage": [
+          "la diaria"
+        ],
+        "score": 7.865,
+        "id": "ab61d632fd017873",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:09.091977+00:00",
+        "image": "assets/noticias/894dc1ab042bc30f52f0.webp",
+        "image_credit": "la diaria"
+      }
+    ],
+    "Fútbol": [
+      {
+        "title": "La selección uruguaya sub 20 goleó a Chile en otro amistoso previo al Sudamericano 2027",
+        "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/la-seleccion-uruguaya-sub-20-goleo-a-chile-en-otro-amistoso-previo-al-sudamericano-2027",
+        "outlet": "la diaria",
+        "region": "Uruguay",
+        "independent": true,
+        "section": "Fútbol",
+        "published_at": "2026-12-17T23:17:31+00:00",
+        "excerpt": "Este jueves, el equipo de Diego Forlán tuvo un ensayo muy positivo mientras el técnico trabaja en concretar la lista definitiva de 23 futbolistas para viajar a Colombia. Esta semana, la selección…",
+        "coverage": [
+          "la diaria"
+        ],
+        "score": 7.841,
+        "id": "943060182beb7856",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:24.867545+00:00",
+        "image": "assets/noticias/67b2b7c0936bf320d35c.webp",
+        "image_credit": "la diaria"
+      },
+      {
+        "title": "Copa Libertadores: Nacional debutará ante Deportivo La Guaira",
+        "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/copa-libertadores-nacional-debutara-ante-deportivo-la-guaira",
+        "outlet": "la diaria",
+        "region": "Uruguay",
+        "independent": true,
+        "section": "Fútbol",
+        "published_at": "2026-12-17T16:32:52+00:00",
+        "excerpt": "Montevideo City Torque, en tanto, espera por Aucas de Ecuador en la fase 2; ambos uruguayos definirán como locatarios en su primer cruce y no se enfrentarán, por lo que ambos podrían llegar a la…",
+        "coverage": [
+          "la diaria"
+        ],
+        "score": 6.717,
+        "id": "5b5cc0a8cd3ee1af",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:24.985683+00:00",
+        "image": "assets/noticias/bbf4e29b2bcb58725d91.webp",
+        "image_credit": "la diaria"
+      },
+      {
+        "title": "Copa Sudamericana: los equipos uruguayos conocen sus rivales",
+        "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/copa-sudamericana-los-equipos-uruguayos-conocen-sus-rivales",
+        "outlet": "la diaria",
+        "region": "Uruguay",
+        "independent": true,
+        "section": "Fútbol",
+        "published_at": "2026-12-17T16:24:19+00:00",
+        "excerpt": "Deportivo Maldonado se cruzará con Wanderers y Racing con Albion. La Copa Sudamericana sorteó la primera fase, que es la previa para llegar a la fase de grupos de los equipos de todos los países del…",
+        "coverage": [
+          "la diaria"
+        ],
+        "score": 6.693,
+        "id": "b12a97fa5dd95ab7",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:24.835038+00:00",
+        "image": "assets/noticias/f9b2602fd78c679542d8.webp",
+        "image_credit": "la diaria"
+      },
+      {
+        "title": "No fue magia, es fútbol: Ponzio primero miró, después se hizo dueño y ahora todo River camina detrás",
+        "url": "https://www.lanacion.com.ar/deportes/futbol/no-fue-magia-es-futbol-ponzio-primero-miro-despues-se-hizo-dueno-y-ahora-todo-river-camina-detras-nid18122026",
+        "outlet": "La Nación",
+        "region": "Argentina",
+        "independent": false,
+        "section": "Fútbol",
+        "published_at": "2026-12-18T12:07:03+00:00",
+        "excerpt": "El entrenador tardó en tomar su rol de lleno, hasta que en una conferencia de prensa se plantó y encolumnó al resto; sembró las bases para un 2027 que debería ser mejor",
+        "coverage": [
+          "La Nación"
+        ],
+        "score": 5.979,
+        "id": "45d1eaf89a6676ff",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:24.387945+00:00",
+        "image": "assets/noticias/9b28a9779e1321337c84.jpg",
+        "image_credit": "La Nación"
+      },
+      {
+        "title": "River, hoy EN VIVO: última práctica, viaje a Córdoba para el Trofeo de Campeones y más...",
+        "url": "https://www.ole.com.ar/river-plate/river-plate-vivo-ultima-practica_0_NnkDVhvd7e.html",
+        "outlet": "Olé",
+        "region": "Argentina",
+        "independent": false,
+        "section": "Fútbol",
+        "published_at": "2026-12-18T12:01:19+00:00",
+        "excerpt": "El equipo de Ponzio se prepara para viajar a Córdoba y disputar la última final del año ante Belgrano. La agenda del CARP, minuto a minuto.",
+        "coverage": [
+          "Olé"
+        ],
+        "score": 5.963,
+        "id": "449d3ab419acf583",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:23.786838+00:00",
+        "image": "assets/noticias/ba61e00bf49557dc024d.jpg",
+        "image_credit": "Olé"
+      },
+      {
+        "title": "Las felicitaciones de Messi al equipo uruguayo que comparte con Luis Suárez",
+        "url": "https://www.ole.com.ar/futbol-internacional/felicitaciones-messi-equipo-suarez-uruguay-deportivo-lsm-campeon_0_asiKT4wefh.html",
+        "outlet": "Olé",
+        "region": "Argentina",
+        "independent": false,
+        "section": "Fútbol",
+        "published_at": "2026-12-18T11:57:08+00:00",
+        "excerpt": "Deportivo LSM, el club de Leo y el delantero uruguayo, salió campeón de la tercera categoría de formativas y el saludo de los dos dueños y cracks no tardó en llegar.",
+        "coverage": [
+          "Olé"
+        ],
+        "score": 5.951,
+        "id": "3a420b0acb9a6fdd",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:25.204569+00:00",
+        "image": "assets/noticias/4c2a10ca020c41295493.jpg",
+        "image_credit": "Olé"
+      }
+    ],
+    "Básquetbol": [
+      {
+        "title": "Unicaja vs Joventut: horario y dónde ver el partido de la Liga Endesa en TV",
+        "url": "https://www.solobasket.com/liga-endesa/unicaja-joventut-horario-donde-ver-tv-liga-endesa",
+        "outlet": "Solo Basket",
+        "region": "España",
+        "independent": true,
+        "section": "Básquetbol",
+        "published_at": "2026-12-18T12:07:00+00:00",
+        "excerpt": "El Unicaja recibe al Joventut el sábado a las 19:30 horas en el Carpena, en DAZN, con Mike Tobey ya disponible tras su fichaje y Nedovic todavía sin poder debutar.",
+        "coverage": [
+          "Solo Basket"
+        ],
+        "score": 9.978,
+        "id": "f6de485017c7db9f",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:10.071760+00:00",
+        "image": "assets/noticias/6dba4851bb4ae03635a0.jpg",
+        "image_credit": "Solo Basket"
+      },
+      {
+        "title": "Baskonia vs París: horario y dónde ver el partido de la Euroliga en TV",
+        "url": "https://www.solobasket.com/euroliga/baskonia-paris-horario-donde-ver-tv-euroliga",
+        "outlet": "Solo Basket",
+        "region": "España",
+        "independent": true,
+        "section": "Básquetbol",
+        "published_at": "2026-12-18T11:04:00+00:00",
+        "excerpt": "El Baskonia recibe al París este viernes a las 20:30 horas en el Buesa Arena, en M+ Baloncesto 2, tras encadenar cuatro victorias seguidas en la Euroliga.",
+        "coverage": [
+          "Solo Basket"
+        ],
+        "score": 9.803,
+        "id": "16bb38cb43c681d8",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:09.823930+00:00",
+        "image": "assets/noticias/dff39a5adb2c519543ef.jpg",
+        "image_credit": "Solo Basket"
+      },
+      {
+        "title": "NBA Europa avanza con acuerdos con clubes y quiere al Real Madrid y al Barça; el PSG, más cerca, según MD",
+        "url": "https://www.solobasket.com/nba/nba-europa-acuerdos-clubes-real-madrid-barca-psg",
+        "outlet": "Solo Basket",
+        "region": "España",
+        "independent": true,
+        "section": "Básquetbol",
+        "published_at": "2026-12-18T10:08:00+00:00",
+        "excerpt": "Según Mundo Deportivo, la NBA ya tiene acuerdos con varios clubes para NBA Europa, quiere al Real Madrid y al Barça y ve más cerca al PSG. Madrid y Barcelona, ciudades objetivo.",
+        "coverage": [
+          "Solo Basket"
+        ],
+        "score": 9.648,
+        "id": "59c436a8134755f0",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:26.747894+00:00",
+        "image": "assets/noticias/63676f6f658940d4eebb.jpg",
+        "image_credit": "Solo Basket"
+      },
+      {
+        "title": "La FUBB anunció nuevo contrato con Tenfield por 10 años, que fue rechazado por los gremios de jugadores…",
+        "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/la-fubb-anuncio-nuevo-contrato-con-tenfield-por-10-anos-que-fue-rechazado-por-los-gremios-de-jugadores-entrenadores-y-arbitros",
+        "outlet": "la diaria",
+        "region": "Uruguay",
+        "independent": true,
+        "section": "Básquetbol",
+        "published_at": "2026-12-18T00:41:00+00:00",
+        "excerpt": "Los gremios no acompañan la firma del nuevo contrato de televisión por considerarla apresurada, pero la Federación Uruguaya de Basketball defendió firmemente su decisión. En las últimas horas del…",
+        "coverage": [
+          "la diaria"
+        ],
+        "score": 8.073,
+        "id": "9dc8b783e94981ec",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:09.437543+00:00",
+        "image": "assets/noticias/da639ac5271bab6f585e.webp",
+        "image_credit": "la diaria"
+      },
+      {
+        "title": "Liga Uruguaya: así quedó la tabla tras el gran triunfo de Nacional sobre Aguada",
+        "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/liga-uruguaya-asi-quedo-la-tabla-tras-el-gran-triunfo-de-nacional-sobre-aguada",
+        "outlet": "la diaria",
+        "region": "Uruguay",
+        "independent": true,
+        "section": "Básquetbol",
+        "published_at": "2026-12-17T13:33:04+00:00",
+        "excerpt": "Esta noche comenzará la decimotercera fecha con dos partidazos; se destaca el enfrentamiento entre Malvín y Goes. Nacional profundizó la crisis deportiva de Aguada al ganarle como visitante 83-63 en…",
+        "coverage": [
+          "la diaria"
+        ],
+        "score": 6.217,
+        "id": "fa8a0e95b0d28ace",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:29.967280+00:00",
+        "image": "assets/noticias/9c9f14b4919e84047db5.webp",
+        "image_credit": "la diaria"
+      },
+      {
+        "title": "Alonzo Verge, máximo anotador de la ACB, seria duda para el derbi",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/18/alonzo-verge-maximo-anotador-de-la-acb-seria-duda-para-el-derbi",
+        "outlet": "Infobae",
+        "region": "Argentina",
+        "independent": false,
+        "section": "Básquetbol",
+        "published_at": "2026-12-18T11:46:31+00:00",
+        "excerpt": "",
+        "coverage": [
+          "Infobae"
+        ],
+        "score": 5.922,
+        "id": "1474352d7d834813",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:29.300175+00:00",
+        "image": "assets/noticias/3e81bb9b51a55587fe79.png",
+        "image_credit": "Infobae"
+      }
+    ],
+    "Tenis": [
+      {
+        "title": "Manipularon un torneo completo y recibieron un castigo ejemplar: el caso que sacude al mundo del tenis",
+        "url": "https://www.infobae.com/deportes/2026/12/17/manipularon-un-torneo-completo-y-recibieron-un-castigo-ejemplar-el-caso-que-sacude-al-mundo-del-tenis",
+        "outlet": "Infobae Deportes",
+        "region": "Argentina",
+        "independent": false,
+        "section": "Tenis",
+        "published_at": "2026-12-17T14:08:08+00:00",
+        "excerpt": "La Agencia Internacional de Integridad del Tenis (ITIA) suspendió por 18 años al exdirector ejecutivo de la Federación Croata de Tenis, Vladimir Jovanoski, y por más de cinco años al extenista…",
+        "coverage": [
+          "Infobae Deportes"
+        ],
+        "score": 2.315,
+        "id": "770328090c858c6f",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:30.870386+00:00",
+        "image": "assets/noticias/f588d1f5d83d2e0b32b0.jpg",
+        "image_credit": "Infobae Deportes"
+      }
+    ],
+    "Tech": [
+      {
+        "title": "Google Maps incorpora rutas y horarios oficiales de buses y trenes en Costa Rica",
+        "url": "https://delfino.cr/2026/12/google-maps-incorpora-rutas-y-horarios-oficiales-de-buses-y-trenes-en-costa-rica",
+        "outlet": "Delfino.cr",
+        "region": "Costa Rica",
+        "independent": true,
+        "section": "Tech",
+        "published_at": "2026-12-18T00:12:19+00:00",
+        "excerpt": "Las personas usuarias pueden consultar recorridos y paradas. El MOPT prevé añadir tarifas y ubicación de autobuses en tiempo real.",
+        "coverage": [
+          "Delfino.cr",
+          "La Nación CR"
+        ],
+        "score": 9.993,
+        "id": "6a578ba0f3fdbdae",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:31.961122+00:00",
+        "image": "assets/noticias/53e5c7df1de83d3e5653.jpg",
+        "image_credit": "Delfino.cr"
+      },
+      {
+        "title": "Comenzó a funcionar el centro de datos de Google en Canelones",
+        "url": "https://ladiaria.com.uy/trabajo/articulo/2026/12/comenzo-a-funcionar-el-centro-de-datos-de-google-en-canelones",
+        "outlet": "la diaria",
+        "region": "Uruguay",
+        "independent": true,
+        "section": "Tech",
+        "published_at": "2026-12-17T20:13:50+00:00",
+        "excerpt": "La ministra de Industria, Energía y Minería, Fernanda Cardona, dijo que la puesta en marcha de las instalaciones es “una excelente noticia”, y que sirve de “evidencia” sobre “cuál es el impacto –o…",
+        "coverage": [
+          "la diaria"
+        ],
+        "score": 7.331,
+        "id": "7cc273cf2b9cb502",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:32.454926+00:00",
+        "image": "assets/noticias/98869e0df9f2d3e7fdad.webp",
+        "image_credit": "la diaria"
+      },
+      {
+        "title": "No eres solo tú: un fallo en móviles Samsung Galaxy provoca cuelgues al instalar apps de la Play Store",
+        "url": "https://hipertextual.com/mobile/fallo-samsung-galaxy-instalar-apps-play-store",
+        "outlet": "Hipertextual",
+        "region": "Mundo",
+        "independent": true,
+        "section": "Tech",
+        "published_at": "2026-12-17T17:34:16+00:00",
+        "excerpt": "Si tu Samsung Galaxy sufre cuelgues o reinicios repentinos cuando intentas instalar apps de la Play Store, no estás solo. Usuarios de algunos modelos de la marca coreana reportan fallos al tratar de…",
+        "coverage": [
+          "Hipertextual"
+        ],
+        "score": 6.887,
+        "id": "54b71d4dd9190eda",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:12.969464+00:00",
+        "image": "assets/noticias/2aa70c84522d3ccd00ec.jpg",
+        "image_credit": "Hipertextual"
+      },
+      {
+        "title": "Se acaba el año y ya tenemos firme candidato a mejor cámara en un teléfono móvil",
+        "url": "https://hipertextual.com/brands/vivo-x500-pro-max-camara-2",
+        "outlet": "Hipertextual",
+        "region": "Mundo",
+        "independent": true,
+        "section": "Tech",
+        "published_at": "2026-12-17T13:03:29+00:00",
+        "excerpt": "Es posiblemente el aspecto en el que más compiten todos los fabricantes de teléfonos móviles. Ser nombrado como la mejor cámara del mercado es un título que sólo puede llevarse uno. Lo mejor de todo…",
+        "coverage": [
+          "Hipertextual"
+        ],
+        "score": 6.135,
+        "id": "40af446ba4bc2b3b",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:31.480067+00:00",
+        "image": "assets/noticias/db9ca96cec9dea3a047d.jpg",
+        "image_credit": "Hipertextual"
+      },
+      {
+        "title": "Estados Unidos prepara una norma para rastrear chips y bloquear su uso en China",
+        "url": "https://www.infobae.com/estados-unidos/2026/12/18/estados-unidos-prepara-una-norma-para-rastrear-chips-y-bloquear-su-uso-en-china",
+        "outlet": "Infobae",
+        "region": "Argentina",
+        "independent": false,
+        "section": "Tech",
+        "published_at": "2026-12-18T12:04:29+00:00",
+        "excerpt": "La iniciativa impondrá a los fabricantes de semiconductores que incluyan un software. La presión crece tras la confirmación del contrabando de estos productos claves para el desarrollo de IA",
+        "coverage": [
+          "Infobae"
+        ],
+        "score": 5.971,
+        "id": "0f07529b2f2a55f4",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:31.712766+00:00",
+        "image": "assets/noticias/5c4295d52d792738cb71.jpg",
+        "image_credit": "Infobae"
+      },
+      {
+        "title": "¿Por qué EEUU elige Argentina para un acuerdo tecnológico?",
+        "url": "https://www.infobae.com/opinion/2026/12/18/por-que-eeuu-elige-argentina-para-un-acuerdo-tecnologico",
+        "outlet": "Infobae",
+        "region": "Argentina",
+        "independent": false,
+        "section": "Tech",
+        "published_at": "2026-12-18T11:51:12+00:00",
+        "excerpt": "El entendimiento, suscripto este lunes, contempla cooperación en inteligencia artificial, energía nuclear, minerales críticos, espacio y redes 5G y 6G, según los detalles difundidos durante el…",
+        "coverage": [
+          "Infobae"
+        ],
+        "score": 5.935,
+        "id": "005d00bc8dd791c8",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:31.607883+00:00",
+        "image": "assets/noticias/319fff0d2c5892ca6067.jpg",
+        "image_credit": "Infobae"
+      }
+    ],
+    "IA": [
+      {
+        "title": "Miami Dade College probará cursos de NVIDIA para formar técnicos en inteligencia artificial",
+        "url": "https://www.infobae.com/estados-unidos/2026/12/18/miami-dade-college-probara-cursos-de-nvidia-para-formar-tecnicos-en-inteligencia-artificial",
+        "outlet": "Infobae",
+        "region": "Argentina",
+        "independent": false,
+        "section": "IA",
+        "published_at": "2026-12-18T12:10:15+00:00",
+        "excerpt": "La institución de Miami fue seleccionada entre seis centros educativos para capacitar estudiantes y trabajadores en operación de centros de datos, refrigeración, energía y redes de alta capacidad",
+        "coverage": [
+          "Infobae"
+        ],
+        "score": 5.987,
+        "id": "613dd22ac5c583df",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:34.334483+00:00",
+        "image": "assets/noticias/7af53f5b7768700d4e33.jpg",
+        "image_credit": "Infobae"
+      },
+      {
+        "title": "Daniela Amodei, de Anthropic, se convierte en la mujer más rica de Estados Unidos que construyó su propia…",
+        "url": "https://www.infobae.com/tecno/2026/12/18/daniela-amodei-de-anthropic-se-convierte-en-la-mujer-mas-rica-de-estados-unidos-que-construyo-su-propia-fortuna",
+        "outlet": "Infobae",
+        "region": "Argentina",
+        "independent": false,
+        "section": "IA",
+        "published_at": "2026-12-18T11:43:45+00:00",
+        "excerpt": "La empresaria cofundó Anthropic junto a su hermano Dario en 2021 y hoy posee cerca del 1,4% de una de las compañías más valiosas del sector tecnológico",
+        "coverage": [
+          "Infobae"
+        ],
+        "score": 5.914,
+        "id": "71fbb844e647e34f",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:34.147342+00:00",
+        "image": "assets/noticias/5d06f9de740dc5d5c934.jpg",
+        "image_credit": "Infobae"
+      },
+      {
+        "title": "Retiran juguetes infantiles con chatbots de IA por contenido sexual y consejos peligrosos",
+        "url": "https://www.infobae.com/estados-unidos/2026/12/18/amazon-walmart-y-ebay-retiran-juguetes-infantiles-con-chatbots-de-ia-por-contenido-sexual-y-consejos-peligrosos",
+        "outlet": "Infobae",
+        "region": "Argentina",
+        "independent": false,
+        "section": "IA",
+        "published_at": "2026-12-18T11:34:44+00:00",
+        "excerpt": "En Estados Unidos, Amazon, Walmart, Macy’s y eBay reaccionaron tras pruebas que detectaron diálogos explícitos, referencias a armas e indicaciones para hallar objetos riesgosos en el hogar.",
+        "coverage": [
+          "Infobae"
+        ],
+        "score": 5.889,
+        "id": "398efda614b19623",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:34.273260+00:00",
+        "image": "assets/noticias/018707f35e545df6e81a.jpg",
+        "image_credit": "Infobae"
+      },
+      {
+        "title": "Descartan fallo de inteligencia en atentado antisemita en Australia",
+        "url": "https://www.dw.com/es/descartan-fallo-de-inteligencia-en-atentado-antisemita-en-australia/a-80260385?maca=spa-rss-sp-all-1122-rdf",
+        "outlet": "DW español",
+        "region": "Mundo",
+        "independent": false,
+        "section": "IA",
+        "published_at": "2026-12-18T02:37:00+00:00",
+        "excerpt": "El primer ministro australiano, Anthony Albanese, afirmó que el informe muestra \"magnitud del antisemitismo\" en el país y prometió adoptar sus recomendaciones.",
+        "coverage": [
+          "DW español"
+        ],
+        "score": 4.395,
+        "id": "461ffcb879676c01",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:35.012000+00:00",
+        "image": "assets/noticias/eab0c7c7e2a37a94ad42.jpg",
+        "image_credit": "DW español"
+      },
+      {
+        "title": "La inteligencia artificial china pierde fuelle pese a las inversiones",
+        "url": "https://www.dw.com/es/la-inteligencia-artificial-china-pierde-fuelle-pese-a-las-inversiones/a-80259405?maca=spa-rss-sp-all-1122-rdf",
+        "outlet": "DW español",
+        "region": "Mundo",
+        "independent": false,
+        "section": "IA",
+        "published_at": "2026-12-17T19:50:00+00:00",
+        "excerpt": "China está invirtiendo miles de millones en el desarrollo de la IA, pero los resultados no se materializan. ¿Podrá sobrevivir su apuesta por la estrategia tecnológica de bajo costo?",
+        "coverage": [
+          "DW español"
+        ],
+        "score": 3.265,
+        "id": "d3e194bdd7f635b0",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:35.888962+00:00",
+        "image": "assets/noticias/6fe181c59badd114b787.jpg",
+        "image_credit": "DW español"
+      },
+      {
+        "title": "U Fidélitas impulsa la formación en inteligencia artificial con un curso gratuito a todos los estudiantes…",
+        "url": "https://www.nacion.com/blogs/u-fidelitas-impulsa-la-formacion-en-inteligencia/6CUT4NMJLFG3ZA2LBURHNNK2ZA/story",
+        "outlet": "La Nación CR",
+        "region": "Costa Rica",
+        "independent": false,
+        "section": "IA",
+        "published_at": "2026-12-17T14:11:50+00:00",
+        "excerpt": "La universidad integra la IA en la experiencia universitaria mediante capacitación práctica, herramientas de autogestión y lineamientos que promueven su uso responsable",
+        "coverage": [
+          "La Nación CR"
+        ],
+        "score": 2.325,
+        "id": "125c895dd9b64577",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:35.124190+00:00",
+        "image": "assets/noticias/40558545a7f12c8f2f60.jpg",
+        "image_credit": "La Nación CR"
+      }
+    ],
+    "Viajes": [
+      {
+        "title": "SUBE Digital, tarjetas sin contacto y billeteras virtuales: las nuevas opciones para viajar en tren en el AMBA",
+        "url": "https://www.eldiarioar.com/sociedad/sube-digital-tarjetas-contacto-billeteras-virtuales-nuevas-opciones-viajar-tren-amba_1_13746093.html",
+        "outlet": "elDiarioAR",
+        "region": "Argentina",
+        "independent": true,
+        "section": "Viajes",
+        "published_at": "2026-12-18T11:03:14+00:00",
+        "excerpt": "La apertura de medios ya está disponible en las líneas ferroviarias Urquiza, Mitre, San Martín, Roca, Sarmiento, Belgrano Norte y Belgrano Sur. También alcanza al Tren Universitario de La Plata y al…",
+        "coverage": [
+          "elDiarioAR"
+        ],
+        "score": 9.801,
+        "id": "093f1cfdbe83d320",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:07.898808+00:00",
+        "image": "assets/noticias/53074b4ed7a4a459b502.jpg",
+        "image_credit": "elDiarioAR"
+      },
+      {
+        "title": "Las 11 mejores excursiones desde Toledo para hacer en un día",
+        "url": "https://www.viajablog.com/mejores-excursiones-desde-toledo",
+        "outlet": "Viajablog",
+        "region": "Mundo",
+        "independent": true,
+        "section": "Viajes",
+        "published_at": "2026-12-18T10:26:41+00:00",
+        "excerpt": "Si tienes varios días para visitar Toledo, merece la pena reservar al menos uno para descubrir sus alrededores. A poca […]",
+        "coverage": [
+          "Viajablog"
+        ],
+        "score": 9.7,
+        "id": "10c14b1f8cd16f8a",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:14.250502+00:00",
+        "image": "assets/noticias/381b989faa759885552a.webp",
+        "image_credit": "Viajablog"
+      },
+      {
+        "title": "Qué hacer en Sídney en familia: nuestra ruta, ballenas y Blue Mountains",
+        "url": "https://queverentusviajes.com/que-hacer-en-sydney-en-familia",
+        "outlet": "El Pachinko",
+        "region": "Mundo",
+        "independent": true,
+        "section": "Viajes",
+        "published_at": "2026-12-18T08:30:05+00:00",
+        "excerpt": "Llegamos a Sídney con la pena de saber que era el final de nuestro viaje, pero la ciudad nos lo puso fácil. La Ópera, el puente de la bahía, las playas, los ferris cruzando el puerto… y, sobre todo…",
+        "coverage": [
+          "El Pachinko"
+        ],
+        "score": 9.376,
+        "id": "9e34da17898d2b81",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:13.431037+00:00",
+        "image": "assets/noticias/9c308add5ebb5b8574bf.png",
+        "image_credit": "El Pachinko"
+      },
+      {
+        "title": "Dónde alojarse cerca del Alto Tajo: mejores zonas y casas rurales",
+        "url": "https://www.viajablog.com/donde-alojarse-alto-tajo",
+        "outlet": "Viajablog",
+        "region": "Mundo",
+        "independent": true,
+        "section": "Viajes",
+        "published_at": "2026-12-18T06:44:48+00:00",
+        "excerpt": "Elegir dónde alojarse cerca del Alto Tajo es una de las decisiones más importantes al organizar una escapada por este […]",
+        "coverage": [
+          "Viajablog"
+        ],
+        "score": 9.083,
+        "id": "fceb082db4b8185c",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:17.610487+00:00",
+        "image": "assets/noticias/42a79d735a5ae31f43e8.webp",
+        "image_credit": "Viajablog"
+      },
+      {
+        "title": "MOPT busca recuperar rutas de bus en San Vito, Bribri y Guácimo en 2027",
+        "url": "https://delfino.cr/2026/12/mopt-busca-recuperar-rutas-de-bus-en-san-vito-bribri-y-guacimo-en-2027",
+        "outlet": "Delfino.cr",
+        "region": "Costa Rica",
+        "independent": true,
+        "section": "Viajes",
+        "published_at": "2026-12-18T00:29:30+00:00",
+        "excerpt": "Las gestiones para el primer trimestre también incluyen una recuperación parcial del servicio de Barrio México y rutas internas de Acosta.",
+        "coverage": [
+          "Delfino.cr"
+        ],
+        "score": 8.041,
+        "id": "ff16a223eedbef28",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:36.565180+00:00",
+        "image": "assets/noticias/b210de2936b927c1cbbc.jpg",
+        "image_credit": "Delfino.cr"
+      },
+      {
+        "title": "¿Tener más información nos está enseñando a viajar mejor?",
+        "url": "https://www.infobae.com/peru/2026/12/18/tener-mas-informacion-nos-esta-ensenando-a-viajar-mejor",
+        "outlet": "Infobae",
+        "region": "Argentina",
+        "independent": false,
+        "section": "Viajes",
+        "published_at": "2026-12-18T12:11:32+00:00",
+        "excerpt": "En tiempos de información prácticamente ilimitada, el desafío ya no es solamente saber más sobre un destino, sino desarrollar el criterio necesario para tomar nuestras propias decisiones",
+        "coverage": [
+          "Infobae"
+        ],
+        "score": 5.991,
+        "id": "7052a5c804a7f2e9",
+        "url_verified": true,
+        "url_status": 200,
+        "url_checked_at": "2026-12-18T12:15:38.604795+00:00",
+        "image": "assets/noticias/00a2e147d2df9edb8d80.jpg",
+        "image_credit": "Infobae"
+      }
+    ]
+  },
+  "resumen": [
+    "Congreso de EE. UU. resella ley de transparencia sobre archivos Epstein tras veto de Trump (Delfino.cr).",
+    "El Congreso de EE.UU. se rebela ante Trump y anula su veto al proyecto de ley de transparencia sobre Epstein (elDiarioAR).",
+    "El Congreso levantó el veto de Trump a una ley para el acceso a los documentos del caso Epstein (la diaria).",
+    "Santi Aldama firma 23 puntos ante los Sixers, la mejor anotación de un español en la NBA esta temporada (Solo Basket)."
+  ],
+  "resumen_method": "extractivo",
+  "counts": {
+    "total": 49,
+    "lead": 1,
+    "destacadas": 5,
+    "sections": {
+      "Política": 6,
+      "Economía": 6,
+      "Fútbol": 6,
+      "Básquetbol": 6,
+      "Tenis": 1,
+      "Tech": 6,
+      "IA": 6,
+      "Viajes": 6
+    },
+    "independent": 35,
+    "images": 49,
+    "regions": {
+      "Argentina": 15,
+      "Uruguay": 8,
+      "Costa Rica": 8,
+      "España": 10,
+      "Mundo": 8
+    }
+  },
+  "feed_status": [
+    {
+      "outlet": "elDiarioAR",
+      "rss": "https://www.eldiarioar.com/rss/",
+      "status": 200,
+      "recent_items": 10,
+      "note": null,
+      "final_url": "https://www.eldiarioar.com/rss/"
+    },
+    {
+      "outlet": "Cenital",
+      "rss": "https://cenital.com/feed/",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "outlet": "Revista Anfibia",
+      "rss": "https://www.revistaanfibia.com/feed/",
+      "status": 200,
+      "recent_items": 1,
+      "note": null,
+      "final_url": "https://www.revistaanfibia.com/feed/"
+    },
+    {
+      "outlet": "Chequeado",
+      "rss": "https://chequeado.com/feed/",
+      "status": 200,
+      "recent_items": 0,
+      "note": null,
+      "final_url": "https://chequeado.com/feed/"
+    },
+    {
+      "outlet": "la diaria",
+      "rss": "https://ladiaria.com.uy/feeds/articulos/",
+      "status": 200,
+      "recent_items": 19,
+      "note": null,
+      "final_url": "https://ladiaria.com.uy/feeds/articulos/"
+    },
+    {
+      "outlet": "Montevideo Portal",
+      "rss": "https://www.montevideo.com.uy/anxml.aspx?58",
+      "status": 200,
+      "recent_items": 17,
+      "note": null,
+      "final_url": "https://www.montevideo.com.uy/anxml.aspx?58"
+    },
+    {
+      "outlet": "Delfino.cr",
+      "rss": "https://delfino.cr/feed",
+      "status": 200,
+      "recent_items": 6,
+      "note": null,
+      "final_url": "https://delfino.cr/feed"
+    },
+    {
+      "outlet": "Semanario Universidad",
+      "rss": "https://semanariouniversidad.com/feed/",
+      "status": 200,
+      "recent_items": 4,
+      "note": null,
+      "final_url": "https://semanariouniversidad.com/feed/"
+    },
+    {
+      "outlet": "El Observador CR",
+      "rss": "https://observador.cr/feed/",
+      "status": 200,
+      "recent_items": 5,
+      "note": null,
+      "final_url": "https://observador.cr/feed/"
+    },
+    {
+      "outlet": "elDiario.es",
+      "rss": "https://www.eldiario.es/rss/",
+      "status": 200,
+      "recent_items": 14,
+      "note": null,
+      "final_url": "https://www.eldiario.es/rss/"
+    },
+    {
+      "outlet": "El Confidencial",
+      "rss": "https://rss.elconfidencial.com/espana/",
+      "status": 200,
+      "recent_items": 2,
+      "note": null,
+      "final_url": "https://rss.elconfidencial.com/espana/"
+    },
+    {
+      "outlet": "infoLibre",
+      "rss": "https://www.infolibre.es/rss/",
+      "status": 200,
+      "recent_items": 3,
+      "note": null,
+      "final_url": "https://www.infolibre.es/rss/"
+    },
+    {
+      "outlet": "Xataka",
+      "rss": "https://www.xataka.com/index.xml",
+      "status": 200,
+      "recent_items": 8,
+      "note": null,
+      "final_url": "https://www.xataka.com/feedburner.xml"
+    },
+    {
+      "outlet": "Genbeta",
+      "rss": "https://www.genbeta.com/index.xml",
+      "status": 200,
+      "recent_items": 1,
+      "note": null,
+      "final_url": "https://www.genbeta.com/feedburner.xml"
+    },
+    {
+      "outlet": "BBC Mundo",
+      "rss": "https://feeds.bbci.co.uk/mundo/rss.xml",
+      "status": 200,
+      "recent_items": 8,
+      "note": null,
+      "final_url": "https://feeds.bbci.co.uk/mundo/rss.xml"
+    },
+    {
+      "outlet": "DW español",
+      "rss": "https://rss.dw.com/rdf/rss-sp-all",
+      "status": 200,
+      "recent_items": 6,
+      "note": null,
+      "final_url": "https://rss.dw.com/rdf/rss-sp-all"
+    },
+    {
+      "outlet": "France24 español",
+      "rss": "https://www.france24.com/es/rss",
+      "status": 200,
+      "recent_items": 9,
+      "note": null,
+      "final_url": "https://www.france24.com/es/rss"
+    },
+    {
+      "outlet": "Agencia Pública",
+      "rss": "https://apublica.org/feed/",
+      "status": 200,
+      "recent_items": 0,
+      "note": "Feed verificado, excluido de la edición por idioma: pt-BR",
+      "final_url": "https://apublica.org/feed/"
+    },
+    {
+      "outlet": "Olé",
+      "rss": "https://www.ole.com.ar/rss/ultimas-noticias/",
+      "status": 200,
+      "recent_items": 4,
+      "note": null,
+      "final_url": "https://www.ole.com.ar/rss/ultimas-noticias/"
+    },
+    {
+      "outlet": "ESPN",
+      "rss": "https://www.espn.com/espn/rss/news?section=deportes",
+      "status": 200,
+      "recent_items": 0,
+      "note": "Feed verificado, excluido de la edición por idioma: en",
+      "final_url": "https://www.espn.com/espn/rss/news?section=deportes"
+    },
+    {
+      "outlet": "Marca",
+      "rss": "https://e00-marca.uecdn.es/rss/portada.xml",
+      "status": 200,
+      "recent_items": 14,
+      "note": null,
+      "final_url": "https://e00-xlk-ue-marca.uecdn.es/rss/googlenews/portada.xml"
+    },
+    {
+      "outlet": "Gigantes del Basket",
+      "rss": "https://www.gigantes.com/feed/",
+      "status": 200,
+      "recent_items": 10,
+      "note": null,
+      "final_url": "https://www.gigantes.com/feed/"
+    },
+    {
+      "outlet": "Punto de Break",
+      "rss": "https://www.puntodebreak.com/rss.xml",
+      "status": 200,
+      "recent_items": 10,
+      "note": null,
+      "final_url": "https://www.puntodebreak.com/rss.xml"
+    },
+    {
+      "outlet": "Lonely Planet ES",
+      "rss": "https://www.lonelyplanet.es/rss.xml",
+      "status": 200,
+      "recent_items": 0,
+      "note": null,
+      "final_url": "https://www.lonelyplanet.es/rss.xml"
+    },
+    {
+      "outlet": "Viajeros Callejeros",
+      "rss": "https://www.viajeroscallejeros.com/feed/",
+      "status": 200,
+      "recent_items": 1,
+      "note": null,
+      "final_url": "https://www.viajeroscallejeros.com/feed/"
+    },
+    {
+      "outlet": "Hipertextual",
+      "rss": "https://hipertextual.com/feed",
+      "status": 200,
+      "recent_items": 2,
+      "note": null,
+      "final_url": "https://hipertextual.com/feed/"
+    },
+    {
+      "outlet": "Microsiervos",
+      "rss": "https://www.microsiervos.com/index.xml",
+      "status": 200,
+      "recent_items": 2,
+      "note": null,
+      "final_url": "https://www.microsiervos.com/index.xml"
+    },
+    {
+      "outlet": "Solo Basket",
+      "rss": "https://www.solobasket.com/rss.xml",
+      "status": 200,
+      "recent_items": 10,
+      "note": null,
+      "final_url": "https://www.solobasket.com/feed"
+    },
+    {
+      "outlet": "elDiario.es Viajes",
+      "rss": "https://www.eldiario.es/rss/viajes/",
+      "status": 200,
+      "recent_items": 2,
+      "note": null,
+      "final_url": "https://www.eldiario.es/rss/viajes/"
+    },
+    {
+      "outlet": "Viajablog",
+      "rss": "https://www.viajablog.com/feed/",
+      "status": 200,
+      "recent_items": 9,
+      "note": null,
+      "final_url": "https://www.viajablog.com/feed/"
+    },
+    {
+      "outlet": "El Pachinko",
+      "rss": "https://www.elpachinko.com/feed/",
+      "status": 200,
+      "recent_items": 3,
+      "note": null,
+      "final_url": "https://queverentusviajes.com/feed"
+    },
+    {
+      "outlet": "Diario del Viajero",
+      "rss": "https://www.diariodelviajero.com/index.xml",
+      "status": 200,
+      "recent_items": 7,
+      "note": null,
+      "final_url": "https://www.diariodelviajero.com/feedburner.xml"
+    },
+    {
+      "outlet": "Infobae",
+      "rss": "https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml",
+      "status": 200,
+      "recent_items": 34,
+      "note": null,
+      "final_url": "https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    {
+      "outlet": "La Nación",
+      "rss": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml",
+      "status": 200,
+      "recent_items": 13,
+      "note": null,
+      "final_url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    {
+      "outlet": "Clarín",
+      "rss": "https://www.clarin.com/rss/lo-ultimo/",
+      "status": 200,
+      "recent_items": 0,
+      "note": null,
+      "final_url": "https://www.clarin.com/rss/lo-ultimo/"
+    },
+    {
+      "outlet": "Perfil",
+      "rss": "https://www.perfil.com/feed",
+      "status": 200,
+      "recent_items": 14,
+      "note": null,
+      "final_url": "https://www.perfil.com/feed"
+    },
+    {
+      "outlet": "Infobae Deportes",
+      "rss": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/?outputType=xml",
+      "status": 200,
+      "recent_items": 21,
+      "note": null,
+      "final_url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/?outputType=xml"
+    },
+    {
+      "outlet": "Montevideo Deportes",
+      "rss": "https://www.montevideo.com.uy/anxml.aspx?59",
+      "status": 200,
+      "recent_items": 2,
+      "note": null,
+      "final_url": "https://www.montevideo.com.uy/anxml.aspx?59"
+    },
+    {
+      "outlet": "La Nación CR",
+      "rss": "https://www.nacion.com/arc/outboundfeeds/rss/?outputType=xml",
+      "status": 200,
+      "recent_items": 30,
+      "note": null,
+      "final_url": "https://www.nacion.com/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    {
+      "outlet": "El País",
+      "rss": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+      "status": 200,
+      "recent_items": 47,
+      "note": null,
+      "final_url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"
+    },
+    {
+      "outlet": "RTVE",
+      "rss": "https://api2.rtve.es/rss/temas_noticias.xml",
+      "status": 200,
+      "recent_items": 0,
+      "note": null,
+      "final_url": "https://api2.rtve.es/rss/temas_noticias.xml"
+    },
+    {
+      "outlet": "Euronews en español",
+      "rss": "https://es.euronews.com/rss",
+      "status": 200,
+      "recent_items": 17,
+      "note": null,
+      "final_url": "https://es.euronews.com/rss"
+    },
+    {
+      "outlet": "MIT Technology Review en español",
+      "rss": "https://www.technologyreview.es/rss",
+      "status": 200,
+      "recent_items": 2,
+      "note": null,
+      "final_url": "https://www.technologyreview.es/rss/all"
+    }
+  ],
+  "section_shortages": {
+    "Tenis": 1
+  }
+}
